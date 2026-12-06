@@ -1,0 +1,357 @@
+{
+  "episode": "ep01-xep-hang-mua-gao-bang-tem-phieu",
+  "title": "Tập 1 — Xếp hàng mua gạo bằng tem phiếu (làng Đồng Lúa)",
+  "status": "planned",
+  "status_note": "CHƯA RENDER ĐƯỢC: đang chờ duyệt bảng nhân vật v6, chưa viết render/shots_ep01.py, chưa có audio lời kể KCLS. plan_matrix.py sẽ từ chối render tập này cho tới khi các segment chuyển sang status ready.",
+  "segment_seconds": 30,
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "shots_module": "render.shots_ep01",
+  "script": "episodes/scripts/ep01-xep-hang-mua-gao-bang-tem-phieu.md",
+  "estimated_minutes": 19,
+  "segments": [
+    {
+      "id": "seg-01",
+      "status": "planned",
+      "scene": 1,
+      "scene_name": "Sáng sớm, nhà Hòa",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 1: Sáng sớm, nhà Hòa. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-02",
+      "status": "planned",
+      "scene": 1,
+      "scene_name": "Sáng sớm, nhà Hòa",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 1: Sáng sớm, nhà Hòa. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-03",
+      "status": "planned",
+      "scene": 1,
+      "scene_name": "Sáng sớm, nhà Hòa",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 1: Sáng sớm, nhà Hòa. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-04",
+      "status": "planned",
+      "scene": 1,
+      "scene_name": "Sáng sớm, nhà Hòa",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 1: Sáng sớm, nhà Hòa. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-05",
+      "status": "planned",
+      "scene": 2,
+      "scene_name": "Ra khỏi ngõ",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 2: Ra khỏi ngõ. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-06",
+      "status": "planned",
+      "scene": 2,
+      "scene_name": "Ra khỏi ngõ",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 2: Ra khỏi ngõ. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-07",
+      "status": "planned",
+      "scene": 2,
+      "scene_name": "Ra khỏi ngõ",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 2: Ra khỏi ngõ. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-08",
+      "status": "planned",
+      "scene": 3,
+      "scene_name": "Đến cửa hàng mậu dịch",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 3: Đến cửa hàng mậu dịch. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-09",
+      "status": "planned",
+      "scene": 3,
+      "scene_name": "Đến cửa hàng mậu dịch",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 3: Đến cửa hàng mậu dịch. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-10",
+      "status": "planned",
+      "scene": 3,
+      "scene_name": "Đến cửa hàng mậu dịch",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 3: Đến cửa hàng mậu dịch. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-11",
+      "status": "planned",
+      "scene": 3,
+      "scene_name": "Đến cửa hàng mậu dịch",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 3: Đến cửa hàng mậu dịch. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-12",
+      "status": "planned",
+      "scene": 3,
+      "scene_name": "Đến cửa hàng mậu dịch",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 3: Đến cửa hàng mậu dịch. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-13",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-14",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-15",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-16",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-17",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-18",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-19",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-20",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-21",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-22",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-23",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-24",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-25",
+      "status": "planned",
+      "scene": 4,
+      "scene_name": "Xếp hàng nhích từng bước",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 4: Xếp hàng nhích từng bước. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-26",
+      "status": "planned",
+      "scene": 5,
+      "scene_name": "Đến lượt — cân gạo, đóng dấu sổ",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 5: Đến lượt — cân gạo, đóng dấu sổ. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-27",
+      "status": "planned",
+      "scene": 5,
+      "scene_name": "Đến lượt — cân gạo, đóng dấu sổ",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 5: Đến lượt — cân gạo, đóng dấu sổ. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-28",
+      "status": "planned",
+      "scene": 5,
+      "scene_name": "Đến lượt — cân gạo, đóng dấu sổ",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 5: Đến lượt — cân gạo, đóng dấu sổ. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-29",
+      "status": "planned",
+      "scene": 5,
+      "scene_name": "Đến lượt — cân gạo, đóng dấu sổ",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 5: Đến lượt — cân gạo, đóng dấu sổ. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-30",
+      "status": "planned",
+      "scene": 5,
+      "scene_name": "Đến lượt — cân gạo, đóng dấu sổ",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 5: Đến lượt — cân gạo, đóng dấu sổ. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-31",
+      "status": "planned",
+      "scene": 6,
+      "scene_name": "Gánh gạo về, chiều tà",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 6: Gánh gạo về, chiều tà. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-32",
+      "status": "planned",
+      "scene": 6,
+      "scene_name": "Gánh gạo về, chiều tà",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 6: Gánh gạo về, chiều tà. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-33",
+      "status": "planned",
+      "scene": 6,
+      "scene_name": "Gánh gạo về, chiều tà",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 6: Gánh gạo về, chiều tà. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-34",
+      "status": "planned",
+      "scene": 6,
+      "scene_name": "Gánh gạo về, chiều tà",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 6: Gánh gạo về, chiều tà. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-35",
+      "status": "planned",
+      "scene": 7,
+      "scene_name": "Bữa cơm tối bên đèn dầu",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 7: Bữa cơm tối bên đèn dầu. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-36",
+      "status": "planned",
+      "scene": 7,
+      "scene_name": "Bữa cơm tối bên đèn dầu",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 7: Bữa cơm tối bên đèn dầu. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-37",
+      "status": "planned",
+      "scene": 7,
+      "scene_name": "Bữa cơm tối bên đèn dầu",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 7: Bữa cơm tối bên đèn dầu. Chưa viết shot, chưa có audio."
+    },
+    {
+      "id": "seg-38",
+      "status": "planned",
+      "scene": 7,
+      "scene_name": "Bữa cơm tối bên đèn dầu",
+      "shots": [],
+      "audio": [],
+      "note": "Cảnh 7: Bữa cơm tối bên đèn dầu. Chưa viết shot, chưa có audio."
+    }
+  ]
+}
