@@ -1,0 +1,32 @@
+{
+  "episode": "sample-30s",
+  "fps": 24,
+  "height": 1920,
+  "segment_seconds": 30,
+  "segments": [
+    {
+      "audio": [
+        "audio/l1.wav",
+        "audio/l2.wav",
+        "audio/l3.wav",
+        "audio/l4.wav",
+        "audio/l5.wav",
+        "audio/l6.wav"
+      ],
+      "id": "seg-01",
+      "note": "Mẫu đã dựng sẵn 06/12/2026, dùng để kiểm tra pipeline (smoke test). 6 shot x 5s = 30s.",
+      "shots": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "status": "ready"
+    }
+  ],
+  "shots_module": "render.shots_sample",
+  "title": "Mẫu 30s — phong cách video tham chiếu (3 nhân vật, có màu)",
+  "width": 1080
+}
