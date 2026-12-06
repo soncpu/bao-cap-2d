@@ -1,0 +1,95 @@
+name: Render 2D episode (30s segments, parallel)
+
+# Render 1 tap phim 2D thoi bao cap: chia tap thanh cac doan 30 giay,
+# moi doan chay 1 job rieng (matrix -> chay song song), xong noi lai
+# thanh file mp4 hoan chinh. Chi chay khi bam tay (workflow_dispatch).
+# Repo PUBLIC thi GitHub Actions mien phi (khong ton phut free).
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Thu muc tap trong episodes/ (vd: sample-30s, ep01-xep-hang-mua-gao-bang-tem-phieu)'
+        required: true
+        default: 'sample-30s'
+      segments:
+        description: 'Segment can render, cach nhau bang dau phay — hoac "all" de render toan bo tap'
+        required: false
+        default: 'all'
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    name: Lap danh sach segment
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      episode: ${{ steps.plan.outputs.episode }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build segment matrix
+        id: plan
+        run: |
+          python3 tools/plan_matrix.py \
+            "episodes/${{ inputs.episode }}/segments.json" \
+            "${{ inputs.segments }}"
+
+  render-segment:
+    name: Render ${{ matrix.segment }}
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        segment: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install deps (ffmpeg, Noto fonts, Pillow)
+        run: |
+          ffmpeg -version | head -1 || sudo apt-get install -y ffmpeg
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core
+          python3 -m pip install --quiet Pillow
+      - name: Render segment
+        run: |
+          python3 -m render.render_segment \
+            --spec "episodes/${{ needs.plan.outputs.episode }}/segments.json" \
+            --segment "${{ matrix.segment }}" \
+            --out "out/${{ matrix.segment }}.mp4"
+      - name: Upload segment artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ needs.plan.outputs.episode }}-${{ matrix.segment }}
+          path: out/${{ matrix.segment }}.mp4
+          retention-days: 7
+
+  stitch:
+    name: Noi cac segment thanh tap hoan chinh
+    needs: [plan, render-segment]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download all segment artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: seg-${{ needs.plan.outputs.episode }}-*
+          path: segments/
+          merge-multiple: true
+      - name: Concatenate segments
+        run: |
+          ls -la segments/
+          python3 tools/stitch.py \
+            "episodes/${{ needs.plan.outputs.episode }}/segments.json" \
+            segments/ \
+            "out/${{ needs.plan.outputs.episode }}-final.mp4"
+      - name: Upload final episode artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ needs.plan.outputs.episode }}-final
+          path: out/${{ needs.plan.outputs.episode }}-final.mp4
+          retention-days: 30
